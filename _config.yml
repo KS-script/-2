@@ -1,0 +1,9 @@
+title: SYNC
+description: YouTube 음악 플레이어
+
+# Jekyll이 JS/CSS 파일을 처리하지 않도록 설정
+exclude:
+  - "*.sh"
+  - "node_modules/"
+
+markdown: kramdown
